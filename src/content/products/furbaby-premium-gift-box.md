@@ -50,9 +50,10 @@ faq:
   a: Yes, message us on WhatsApp for bulk pricing and lead times.
 related:
 - sunshine-hamper-2026
+- pawfect-pet-desk-calendar-2026
 retired: false
 datePublished: '2026-09-15'
-dateModified: '2026-10-04'
+dateModified: '2026-11-10'
 migration:
   oldUrl: https://www.happypencils.in/product-page/happy-furbaby-premium-gift-box
   wixId: 1e6d0a60-5f24-7f1f-14f2-68984986a1ae

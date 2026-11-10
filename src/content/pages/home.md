@@ -2,7 +2,7 @@
 title: "Eco Friendly Products In India | Eco Happy"
 slug: home
 newUrl: /
-description: "Eco Happy sells plantable seed pencils, upcycled diaries and sustainable gifting, packed in Pune since 2017."
+description: "Eco Happy makes plantable seed pencils, upcycled diaries and bags, and corporate and festival gifts, from a women-led team in Pune, India, since 2017."
 
 forms: []
 productsListed:

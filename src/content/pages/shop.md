@@ -2,8 +2,7 @@
 title: "Shop Plantable Stationery & Gifts | Eco Happy"
 slug: shop
 newUrl: /shop/
-description: Explore our latest eco-conscious stationery collections. Find the perfect
-  sustainable switch for your home and office needs today.
+description: Plantable stationery and gifts from a women-led team in Pune since 2017. Browse corporate gifting, festive, welcome kits, hampers or desk essentials.
 h1:
 - SHOP
 forms: []

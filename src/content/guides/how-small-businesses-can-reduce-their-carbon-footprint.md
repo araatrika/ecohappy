@@ -5,7 +5,7 @@ description: Practical, low-cost ways a small business can cut its footprint, st
   with everyday consumables like stationery and packaging.
 author: Jagruti Khabiya Jain
 datePublished: '2025-12-13'
-dateModified: '2026-09-17'
+dateModified: '2026-11-10'
 cover: /assets/blog/how-small-businesses-can-reduce-their-carbon-footprint/cover.jpg
 coverAlt: How Small Businesses can reduce their Carbon Footprint?
 coverIsStock: false
@@ -51,8 +51,8 @@ For bulk and corporate orders, several of our lines, the 100-unit seed pen and n
 
 ## The same principles apply beyond stationery
 
-Source ethically, and know where your materials actually come from. Buy locally where you can, since transport is one of the more overlooked emissions sources for a small business. Go digital for anything that doesn't need to be printed. Replace single-use plastics with reusable or biodegradable alternatives, even in small internal things like office supplies. And use recyclable outer packaging by default, not as an occasional upgrade.
+Source ethically, and know where your materials actually come from. Buy locally where you can, since transport is one of the more overlooked emissions sources for a small business. Go digital for anything that doesn't need to be printed. Replace single-use plastics with reusable alternatives, even in small internal things like office supplies. And use recyclable outer packaging by default, not as an occasional upgrade.
 
-None of this requires a sustainability department or a large budget. It requires picking the consumables you already buy every month and choosing the version that doesn't need to be thrown away.
+None of this requires a dedicated team or a large budget. It requires picking the consumables you already buy every month and choosing the version that doesn't need to be thrown away.
 
 If you're running a business and want to start with stationery and gifting, [reach out for a sample kit](/gifting/corporate/); that's usually the simplest place to begin. To put a number on it first, run your own quantities through the [impact calculator](/impact-calculator/).

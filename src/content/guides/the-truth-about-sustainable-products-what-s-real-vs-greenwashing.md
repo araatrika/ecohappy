@@ -5,7 +5,7 @@ description: How to tell a genuinely substantiated sustainability claim from vag
   greenwashing, using India's own CCPA and ASCI guidelines as the test.
 author: Jagruti Khabiya Jain
 datePublished: '2025-12-22'
-dateModified: '2026-09-17'
+dateModified: '2026-11-10'
 cover: /assets/blog/the-truth-about-sustainable-products-what-s-real-vs-greenwashing/cover.jpg
 coverAlt: The Truth About “Sustainable” Products, What’s Real vs. Greenwashing
 coverIsStock: false
@@ -37,7 +37,7 @@ faq:
 
 ![The Truth About “Sustainable” Products: What’s Real vs. Greenwashing: cover photo](/assets/blog/the-truth-about-sustainable-products-what-s-real-vs-greenwashing/image-1.jpg)
 
-A genuine sustainability claim names something checkable: a material, a certification, a process. A greenwashed one uses a feeling instead: "eco-conscious," "natural," "planet-friendly," none of it backed by anything you could actually check.
+A genuine claim names something checkable: a material, a certification, a process. A greenwashed one uses a feeling instead: "eco-conscious," "natural," "planet-friendly," none of it backed by anything you could actually check.
 
 In India, this isn't just a matter of taste anymore. The Central Consumer Protection Authority's 2024 guidelines on greenwashing, and ASCI's own 2024 code, both require environmental claims to be specific, substantiated, and not misleading by omission. A brand that says "eco-friendly" without saying what makes it so is increasingly on the wrong side of that rule, not just the wrong side of good marketing.
 

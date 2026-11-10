@@ -63,7 +63,7 @@ related:
 - upcycled-bedsheet
 retired: false
 datePublished: '2026-09-15'
-dateModified: '2026-10-04'
+dateModified: '2026-11-10'
 migration:
   oldUrl: https://www.happypencils.in/product-page/eco-happy-upcycled-patchwork-fabric
   wixId: bf24458d-d471-9a69-3c4c-faef115dfbd0
@@ -90,13 +90,13 @@ A stylish solution for conscious individuals who value both the environment and 
 
 Each piece of our upcycled patchwork fabric is meticulously handcrafted, ensuring a unique and one-of-a-kind pattern that adds a touch of individuality to any project. Our skilled artisans carefully select and repurpose high-quality fabrics, giving them new life and preventing unnecessary waste.
 
-The versatility of this fabric knows no bounds. Whether you're a fashion enthusiast or a home decor lover, our upcycled patchwork fabric offers endless possibilities. Sew your own garments, bags or home accessories from these upcycled patchwork fabric panels., or even accessories like bags and scarves. Embrace your creativity and let the colorful patchwork patterns inspire your unique style.
+The versatility of this fabric knows no bounds. Whether you're a fashion enthusiast or a home decor lover, our upcycled patchwork fabric offers endless possibilities. Sew your own garments, bags or home accessories from these upcycled patchwork fabric panels, or even accessories like bags and scarves. Embrace your creativity and let the colorful patchwork patterns inspire your unique style.
 
-For home decorators seeking an eco-conscious touch, our upcycled patchwork fabric can transform any space. Design beautiful table runners that will elevate your dining experience with their vibrant colors and textured patterns. Use it to craft bedsheets or covers from offcut fabric instead of buying new yardage.oices. Add a touch of eco-chic to your tables with our stunning table mats and covers, enhancing the ambiance of your home while reducing your ecological footprint.
+For home decorators who want a handmade touch, our upcycled patchwork fabric can transform any space. Design beautiful table runners that will elevate your dining experience with their vibrant colors and textured patterns. Use it to craft bedsheets or covers from offcut fabric instead of buying new yardage. Add a touch of colour to your tables with our stunning table mats and covers, enhancing the ambiance of your home.
 
 Each panel is cut from offcut fabric left over from Eco Happy's own production floor in Pune, so no two panels are identical and nothing new is woven just for this product.
 
-Embrace the uniqueness, embrace the eco-consciousness, and embrace the beauty of our upcycled patchwork fabric.
+Embrace the uniqueness and the beauty of our upcycled patchwork fabric.
 
 Washing instructions - dryclean suggested
 

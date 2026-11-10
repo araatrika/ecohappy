@@ -5,7 +5,7 @@ description: How hotels and resorts are using sustainable stationery for guest a
   and what Eco Happy has supplied for hospitality clients.
 author: Jagruti Khabiya Jain
 datePublished: '2023-04-07'
-dateModified: '2026-09-17'
+dateModified: '2026-11-10'
 cover: /assets/blog/sustainable-stationery-for-luxury-resorts-across-the-globe/cover.jpg
 coverAlt: "Plant Me A5 notebook with a leaf illustration and the words Plant Me"
 coverIsStock: false
@@ -45,6 +45,6 @@ faq:
 
 We've supplied sustainable stationery to Six Senses Hotels Resorts Spas for guest amenities across several of their properties, including Six Senses Zighy Bay, Six Senses Con Dao, and Six Senses Krabey Island.
 
-It's a specific kind of brief to work on. Luxury hospitality can't compromise on how something looks or feels in a guest's hands, and it also can't claim to be eco-conscious while handing out plastic pens at check-in. Plantable and recycled-paper stationery solves both problems at once: it reads as premium, and it's genuinely lower-impact than what it replaces.
+It's a specific kind of brief to work on. Luxury hospitality can't compromise on how something looks or feels in a guest's hands, and it also can't claim to be sustainable while handing out plastic pens at check-in. Plantable and recycled-paper stationery solves both problems at once: it reads as premium, and it is made from recycled paper or seed paper.
 
 If you run a hotel, resort, or hospitality brand and want guest amenities that hold up to both standards, [get in touch](/contact/) for hospitality-scale pricing and samples.

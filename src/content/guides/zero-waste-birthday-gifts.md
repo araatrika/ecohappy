@@ -5,10 +5,10 @@ description: Zero-waste birthday gift ideas, plantable seed-paper cards, upcycle
   fabric diaries and reusable steel items that skip single-use packaging.
 author: Jagruti Khabiya Jain
 datePublished: '2023-04-06'
-dateModified: '2025-12-28'
+dateModified: '2026-11-10'
 cover: /assets/blog/zero-waste-birthday-gifts/cover.jpg
-coverAlt: Zero waste birthday gifts
-coverIsStock: true
+coverAlt: A pink seed ball split into two halves on soil, with seedlings growing from one half
+coverIsStock: false
 tags:
 - birthday
 - diy
@@ -49,4 +49,4 @@ At Araatrika (Eco Happy), fabric offcuts from our own production floor get turne
 
 ...
 
-![Zero Waste Birthday Gifts](/assets/blog/zero-waste-birthday-gifts/cover.jpg)
+![A pink seed ball split into two halves on soil, with seedlings growing from one half](/assets/blog/zero-waste-birthday-gifts/cover.jpg)
