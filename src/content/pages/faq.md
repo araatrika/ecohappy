@@ -39,7 +39,7 @@ We dispatch within 2 to 3 working days of your order, and delivery within India 
 
 ## Do you ship outside India?
 
-We have sent orders to customers abroad. International shipping is priced by destination and weight, so [message us on WhatsApp](https://wa.me/919422062333) before you order and we'll confirm the cost and delivery time.
+Yes. We ship worldwide and have sent orders to customers on all seven continents. International shipping is priced by destination and weight, so [message us on WhatsApp](https://wa.me/919422062333) before you order and we'll confirm the cost and delivery time.
 
 ## Do you accept returns or exchanges?
 

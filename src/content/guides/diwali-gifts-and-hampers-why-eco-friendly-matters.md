@@ -4,7 +4,7 @@ slug: diwali-gifts-and-hampers-why-eco-friendly-matters
 description: "What makes a Diwali gift or hamper eco-friendly, and why that matters more for a bulk corporate order than for a single personal gift."
 author: Jagruti Khabiya Jain
 datePublished: '2026-10-06'
-dateModified: '2026-10-06'
+dateModified: '2026-11-11'
 cover: /assets/blog/diwali-gifts-and-hampers-why-eco-friendly-matters/cover.jpg
 coverAlt: "Eco Happy Diwali hamper with a khunn toran, seed diary, seed pencil and pen, and ubtan soap"
 coverIsStock: false
@@ -30,7 +30,7 @@ timeToRead: 4 min read
 draft: false
 ---
 
-Diwali falls on Sunday, 8 November, and gift and hamper shopping is already picking up. Most people pick by how a hamper looks in photos, and most procurement teams pick by price per unit. Neither group usually asks what happens to the box after it's opened. This year there's a sharper reason to ask anyway.
+Diwali 2026 fell on Sunday, 8 November, and gift and hamper shopping peaks in the weeks before the festival. Most people pick by how a hamper looks in photos, and most procurement teams pick by price per unit. Neither group usually asks what happens to the box after it's opened. There's a sharper reason to ask anyway.
 
 ## What one gift wrapper adds up to
 

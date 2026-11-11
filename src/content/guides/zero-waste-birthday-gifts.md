@@ -5,7 +5,7 @@ description: Zero-waste birthday gift ideas, plantable seed-paper cards, upcycle
   fabric diaries and reusable steel items that skip single-use packaging.
 author: Jagruti Khabiya Jain
 datePublished: '2023-04-06'
-dateModified: '2026-11-10'
+dateModified: '2026-11-11'
 cover: /assets/blog/zero-waste-birthday-gifts/cover.jpg
 coverAlt: A pink seed ball split into two halves on soil, with seedlings growing from one half
 coverIsStock: false
@@ -45,8 +45,25 @@ faq:
 
 ---
 
-At Araatrika (Eco Happy), fabric offcuts from our own production floor get turned into ribbons for birthday favours instead of going to waste, one small example of how we reuse material rather than buying new.
+Zero-waste birthday gifts are easiest to choose when you pick things that can be planted, reused, or made from material that would otherwise be thrown away. Here is what Eco Happy makes and sells for birthdays, and what we'd suggest when we don't make it ourselves.
 
-...
+## What to give
+
+- **Plantable seed-paper kites and seed balls.** The kites are seed paper with flower or herb seeds. Once they have been used, the paper can be planted instead of thrown out. See [plantable kites](/shop/plantable-kites-set-of-10/) and [seed balls](/shop/seed-balls-set-of-10/).
+- **Upcycled diaries.** Our A5 diary is made from upcycled fabric, so it has a second life as a notebook. See the [upcycled diary](/shop/upcycled-diary-a5/).
+- **Reusable cloth bags.** Upcycled cloth bags work as gift bags and as everyday bags after the party. See the [five-piece set](/shop/upcycled-cloth-bags-set-of-5/) and the [ten-piece set](/shop/upcycled-cloth-bags-set-of-10/).
+- **Reusable items we buy in.** The [reusable tea infuser](/shop/reusable-tea-infuser/) and the [bamboo toothbrush set](/shop/bamboo-toothbrush-set-of-2/) are bought in and sold by Eco Happy. Their pages say so.
+
+## Party favours and packaging
+
+Small favours are where single-use plastic usually creeps in. Seed-paper favours and small reusable items avoid the plastic party bag, and a cloth bag can replace the wrap. If you are ordering for a whole class or a family party, our [seasonal and informal gifting](/gifting/seasonal/) page lists bulk options.
+
+## What happens to our offcuts
+
+Fabric offcuts from our own production floor are turned into ribbons for birthday favours instead of going to waste. It is a small example of how we reuse material rather than buying new.
+
+## How to check a "zero-waste" claim
+
+A gift is zero-waste only if you can name what it is made of and what happens to it after use. Ask what the material is, whether the packaging is paper, cloth or plastic, and whether the item can be planted, reused or recycled. A label that says "eco-friendly" on its own does not answer those questions.
 
 ![A pink seed ball split into two halves on soil, with seedlings growing from one half](/assets/blog/zero-waste-birthday-gifts/cover.jpg)

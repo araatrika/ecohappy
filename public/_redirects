@@ -118,7 +118,7 @@ https://happypencils.in/*  https://ecohappy.in/:splat  301!
 /blogs/positive-environmental-news-of-2025/  /blogs/  301
 # Plain-HTTP www goes straight to the apex in one hop.
 http://www.ecohappy.in/*  https://ecohappy.in/:splat  301!
-/shop/seed-colour-pencils-set-of-2-boxes  /shop/for-artists/  301
-/shop/seed-colour-pencils-set-of-2-boxes/  /shop/for-artists/  301
-/shop/colour-pencils-set-of-2-boxes  /shop/for-artists/  301
-/shop/colour-pencils-set-of-2-boxes/  /shop/for-artists/  301
+/shop/seed-colour-pencils-set-of-2-boxes  /shop/for-artists/  301!
+/shop/seed-colour-pencils-set-of-2-boxes/  /shop/for-artists/  301!
+/shop/colour-pencils-set-of-2-boxes  /shop/for-artists/  301!
+/shop/colour-pencils-set-of-2-boxes/  /shop/for-artists/  301!
