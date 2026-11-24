@@ -1,0 +1,2 @@
+
+# config updated 2026-10-21 by the citability audit: origin main = local main = live = 10e32d5 (owner push; sitemap 79 = build 79; deploy probe passed). Git clean, no locks; push dry-run has no credentials. Still open: no MX/SPF/DMARC for ecohappy.in (Critical). Live hamper page shows raw WhatsApp digits in visible text. Paddy Toran shipping copy contradicts site.json. Build: 87 pages in $HOME/ehb.

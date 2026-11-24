@@ -5,6 +5,9 @@ dist/
 
 # dependencies
 node_modules/
+__pycache__/
+*.pyc
+*.bak-*
 
 # logs
 npm-debug.log*
@@ -27,3 +30,12 @@ claude-seo/
 .claude/
 .cursor/
 .impeccable/
+
+# local secrets and large working artifacts (never commit)
+rzp-key.csv
+files.zip
+dist-check.zip
+ziv3AMYF
+files/
+Claude outputs/
+growth/backups/

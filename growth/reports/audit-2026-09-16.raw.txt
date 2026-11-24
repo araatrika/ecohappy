@@ -1,0 +1,569 @@
+High | pages/contact.md | NAP does not match site.json (Gurudatta Niwas, 95/791, Lane next to Ambedkar School, Gajan…) | 3E
+High | pages/home.md | references a retired AI-generated image (must not ship) | 1D/3B
+Medium | assets-web | 39 web image(s) > 500 KB — largest: products/upcycled-bedsheet/upcycled-bedsheet-3.png (4382 KB); products/upcycled-bedsheet/upcycled-bedsheet-1.png (3186 KB); products/paddy-toran/paddy-toran-1.png (2916 KB); products/upcycled-bedsheet/upcycled-bedsheet-2.png (2885 KB) | 2F
+Medium | faq.json | 6/9 FAQs name "Happy Pencils" and plug products generically — replace with buyer questions per product/category | 2G
+Medium | guides/5-personalized-gifting-ideas-for-this-christmas.md | low stat density: 2 number/source signals in 478 words (target ≥1 per 100) | 3A
+Medium | guides/5-personalized-gifting-ideas-for-this-christmas.md | 1 unsubstantiated green-claim sentence(s): "This Christmas lets spread joy and love through a sustainable and more eco-conscious ways!" | 3A
+Medium | guides/5-personalized-gifting-ideas-for-this-christmas.md:description | length 500 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md | 19 unsubstantiated green-claim sentence(s): "In today’s corporate landscape, sustainability has transitioned from a mere buzzword to a fundamental business" | "Why Choose Sustainable Corporate Gifts?" | 3A
+Medium | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md:cover | no cover image (1200×630 min; real photo, descriptive alt) | 3A
+Medium | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md:description | length 499 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md | low stat density: 0 number/source signals in 214 words (target ≥1 per 100) | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md | thin: 214 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md | 2 unsubstantiated green-claim sentence(s): "By adopting sustainable practices, small businesses can reduce emissions, conserve resources, and influence po" | "When small businesses choose sustainability, they contribute not only to a healthier planet but also to a more" | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md:description | length 500 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/international-zero-waste-day.md | low stat density: 1 number/source signals in 230 words (target ≥1 per 100) | 3A
+Medium | guides/international-zero-waste-day.md | thin: 230 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/international-zero-waste-day.md:description | length 509 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/plantable-kites-soaring-high.md | no self-contained answer in the first 150 words (answer block) | 3A
+Medium | guides/plantable-kites-soaring-high.md | thin: 39 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/plantable-kites-soaring-high.md | 8 old-domain link(s) in body | 3F
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | low stat density: 0 number/source signals in 60 words (target ≥1 per 100) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | thin: 60 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | 8 old-domain link(s) in body | 3F
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | 3 unsubstantiated green-claim sentence(s): "We're grateful to be working with Six Senses Hotels Resorts Spas as their sustainable stationery partner for v" | "Their resorts are not only eco conscious but also highly luxurious!" | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md:cover | no cover image (1200×630 min; real photo, descriptive alt) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md:description | length 398 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | low stat density: 0 number/source signals in 297 words (target ≥1 per 100) | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | thin: 297 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | 8 unsubstantiated green-claim sentence(s): "Sustainability has become a powerful selling point, and many products today carry labels that promise to be be" | "While some brands are genuinely working to reduce their environmental impact, others use sustainability as a m" | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md:description | length 500 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | low stat density: 0 number/source signals in 256 words (target ≥1 per 100) | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | thin: 256 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | 8 unsubstantiated green-claim sentence(s): "As sustainability becomes more mainstream, many products are labelled eco-friendly, natural, or sustainable." | "Not all green claims mean the same thing, which makes it important to understand what truly defines a sustaina" | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md:description | length 500 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | low stat density: 1 number/source signals in 619 words (target ≥1 per 100) | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | 1 old-domain link(s) in body | 3F
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | 22 unsubstantiated green-claim sentence(s): "In today's era of mindful consumerism, sustainable gifts are not merely a fad anymore — they're a cause." | "But what does it mean to be a sustainable gift, and why should you be interested?" | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md:cover | no cover image (1200×630 min; real photo, descriptive alt) | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md:description | length 499 (target 120–160) — looks auto-truncated from the body | 3A
+Medium | guides/zero-waste-birthday-gifts.md | low stat density: 0 number/source signals in 47 words (target ≥1 per 100) | 3A
+Medium | guides/zero-waste-birthday-gifts.md | thin: 47 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/zero-waste-birthday-gifts.md | 2 unsubstantiated green-claim sentence(s): "At Araatrika, sustainability is at the heart of everything we do." | "Zero Waste Birthday Gifts" | 3A
+Medium | pages/about.md | 8 unsubstantiated green-claim sentence(s): "Our Purpose: Sustainable Luxury, Accessible to All" | "Araatrika stands at the intersection of ethical craftsmanship and conscious commerce." | 3A-3E
+Medium | pages/about.md:description | length 207 (target 120–160) | 3A-3E
+Medium | pages/about.md:title | title length 17 (target 30–60) | 3A-3E
+Medium | pages/contact.md | legacy name "Happy Pencils" shown as the business name (entity: Eco Happy · legalName Araatrika) | 3E
+Medium | pages/contact.md:title | title length 20 (target 30–60) | 3A-3E
+Medium | pages/faq.md | 26 unsubstantiated green-claim sentence(s): "Frequently asked questions What are eco-friendly corporate gifts?" | "Eco-friendly corporate gifts are sustainable products made from biodegradable, recycled, or ethically sourced " | 3A-3E
+Medium | pages/faq.md:description | length 284 (target 120–160) | 3A-3E
+Medium | pages/faq.md:title | title length 15 (target 30–60) | 3A-3E
+Medium | pages/gifting-corporate.md:description | length 230 (target 120–160) | 3A-3E
+Medium | pages/gifting-corporate.md:title | title length 29 (target 30–60) | 3A-3E
+Medium | pages/home.md | 9 unsubstantiated green-claim sentence(s): "Amidst the headlines are stories of resilience, innovation, and environmental conservation and sustainability " | "As sustainability becomes more mainstream, many products are labelled eco-friendly, natural, or sustainable." | 3A-3E
+Medium | pages/learn.md | 5 old-domain link(s) in body | 3F
+Medium | pages/learn.md | 7 unsubstantiated green-claim sentence(s): "Amidst the headlines are stories of resilience, innovation, and environmental conservation and sustainability " | "As sustainability becomes more mainstream, many products are labelled eco-friendly, natural, or sustainable." | 3A-3E
+Medium | pages/learn.md:title | title length 16 (target 30–60) | 3A-3E
+Medium | pages/payment-request.md | old URL /payment-request-page has no redirect line | 3F
+Medium | pages/sale.md:description | length 200 (target 120–160) | 3A-3E
+Medium | pages/sale.md:title | title length 16 (target 30–60) | 3A-3E
+Medium | pages/shipping-and-returns.md:description | length 50 (target 120–160) | 3A-3E
+Medium | pages/shop.md:title | title length 17 (target 30–60) | 3A-3E
+Medium | pages/terms.md | 3 unsubstantiated green-claim sentence(s): "Products & Usage All products are made with sustainability in mind and are intended for personal, educational," | "Happy Pencils is not responsible for delays caused by logistics partners, natural events, or incorrect address" | 3A-3E
+Medium | products/advanced-mandala-book-with-colour-pencils.md | description 84 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/advanced-mandala-book-with-colour-pencils.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/advanced-mandala-book-with-colour-pencils.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/advanced-mandala-book-with-colour-pencils.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/advanced-mandala-book-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): advanced-mandala-book-with-colour-pencils-2.jpg 756x756 | 2F
+Medium | products/advanced-mandala-book-with-colour-pencils.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/advanced-mandala-book-with-colour-pencils.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/advanced-mandala-book-with-colour-pencils.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/bamboo-toothbrush-set-of-2.md | description 24 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/bamboo-toothbrush-set-of-2.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/bamboo-toothbrush-set-of-2.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/bamboo-toothbrush-set-of-2.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/bamboo-toothbrush-set-of-2.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/beginners-mandala-book-with-colour-pencils.md | description 86 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/beginners-mandala-book-with-colour-pencils.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/beginners-mandala-book-with-colour-pencils.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/beginners-mandala-book-with-colour-pencils.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/beginners-mandala-book-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): beginners-mandala-book-with-colour-pencils-2.jpg 756x756 | 2F
+Medium | products/beginners-mandala-book-with-colour-pencils.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/beginners-mandala-book-with-colour-pencils.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/beginners-mandala-book-with-colour-pencils.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/checkerboard-planner-2026.md | description 91 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/checkerboard-planner-2026.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice for your daily productivity." | 2A-2C
+Medium | products/checkerboard-planner-2026.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/checkerboard-planner-2026.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/checkerboard-planner-2026.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/checkerboard-planner-2026.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/checkerboard-planner-2026.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/colour-pencils-set-of-2-boxes.md | description 38 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/colour-pencils-set-of-2-boxes.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "- Make a conscious choice with Color Pencils from Eco Happy." | 2A-2C
+Medium | products/colour-pencils-set-of-2-boxes.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/colour-pencils-set-of-2-boxes.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/colour-pencils-set-of-2-boxes.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/colour-pencils-set-of-2-boxes.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/customised-seed-pencils-100-bulk.md | description 66 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/customised-seed-pencils-100-bulk.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with Pencils from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/customised-seed-pencils-100-bulk.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/customised-seed-pencils-100-bulk.md:availability | bulk item marked InStock (schema/feed should say MadeToOrder/PreOrder) | 2E
+Medium | products/customised-seed-pencils-100-bulk.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/customised-seed-pencils-100-bulk.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/customised-seed-pencils-100-bulk.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/customised-seed-pencils-50.md | description 77 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/customised-seed-pencils-50.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with Pencils from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/customised-seed-pencils-50.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/customised-seed-pencils-50.md:availability | bulk item marked InStock (schema/feed should say MadeToOrder/PreOrder) | 2E
+Medium | products/customised-seed-pencils-50.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/customised-seed-pencils-50.md:images | 1 image(s) under 800px shortest side (Shopping bar): customised-seed-pencils-50-3.jpg 720x720 | 2F
+Medium | products/customised-seed-pencils-50.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/customised-seed-pencils-50.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/customised-seed-pencils-50.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/cutlery-kit.md | description 57 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/cutlery-kit.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/cutlery-kit.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/cutlery-kit.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/cutlery-kit.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/cutlery-kit.md:seoTitle | title length 23 (target 30–60) | 2E
+Medium | products/desk-calendar-2024.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/desk-calendar-2024.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/desk-calendar-2024.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/desk-calendar-2024.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/desk-calendar-2026.md | description 78 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/desk-calendar-2026.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Our plantable desk calendar is designed for the eco-conscious professional who wants to reduce their carbon fo" | "- Eco-Friendly Decor: Comes with a reusable/recyclable stand that looks great on any desk." | 2A-2C
+Medium | products/desk-calendar-2026.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/desk-calendar-2026.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/desk-calendar-2026.md:images.alt | 5/5 images without alt text (object + material + context) | 2A-2C
+Medium | products/desk-calendar-2026.md:seoDescription | description length 162 (target 120–160) | 2E
+Medium | products/desk-calendar-2026.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/diy-animal-keychain-kit.md | description 32 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/diy-animal-keychain-kit.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/diy-animal-keychain-kit.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/diy-animal-keychain-kit.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/diy-animal-keychain-kit.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/diy-animal-keychain-kit.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/foldable-cloth-bag.md | description 69 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/foldable-cloth-bag.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "- Eco-Friendly: Replaces hundreds of single-use plastic bags." | "Keep it in your car, keep it in your pocket—keep the planet green." | 2A-2C
+Medium | products/foldable-cloth-bag.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/foldable-cloth-bag.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/foldable-cloth-bag.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/foldable-cloth-bag.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/foldable-cloth-bag.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/furbaby-premium-gift-box.md | description 115 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/furbaby-premium-gift-box.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "A Heartfelt Surprise: A blend of fun, comfort, and sustainability in one beautiful box." | 2A-2C
+Medium | products/furbaby-premium-gift-box.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/furbaby-premium-gift-box.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/furbaby-premium-gift-box.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/furbaby-premium-gift-box.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/grow-me-kit.md | description 101 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/grow-me-kit.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "The Grow Me Kit is the perfect choice for a conscious lifestyle." | "- Zero Waste: Every single component is designed to return to the earth." | 2A-2C
+Medium | products/grow-me-kit.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/grow-me-kit.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/grow-me-kit.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/grow-me-kit.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/grow-me-kit.md:seoTitle | title length 23 (target 30–60) | 2E
+Medium | products/mandala-books-set-with-colour-pencils.md | description 66 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/mandala-books-set-with-colour-pencils.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice for your desk and the planet." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/mandala-books-set-with-colour-pencils.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/mandala-books-set-with-colour-pencils.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/mandala-books-set-with-colour-pencils.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/mandala-books-set-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): mandala-books-set-with-colour-pencils-1.jpg 756x756 | 2F
+Medium | products/mandala-books-set-with-colour-pencils.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/mandala-books-set-with-colour-pencils.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/mandala-books-set-with-colour-pencils.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/multicolour-laptop-sleeve.md | description 102 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/multicolour-laptop-sleeve.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Introducing our vibrant Laptop Sleeves, a beautiful fusion of sustainability and empowerment!" | 2A-2C
+Medium | products/multicolour-laptop-sleeve.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/multicolour-laptop-sleeve.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/multicolour-laptop-sleeve.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/multicolour-laptop-sleeve.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/multicolour-laptop-sleeve.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/multicolour-laptop-sleeve.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/newspaper-pencil-box-set-of-2.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with Pencils from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/newspaper-pencil-box-set-of-2.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/newspaper-pencil-box-set-of-2.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/newspaper-pencil-box-set-of-2.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/newspaper-pencil-box-set-of-2.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/newspaper-pencils-100-bulk.md | description 58 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/newspaper-pencils-100-bulk.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with Pencils from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/newspaper-pencils-100-bulk.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/newspaper-pencils-100-bulk.md:availability | bulk item marked InStock (schema/feed should say MadeToOrder/PreOrder) | 2E
+Medium | products/newspaper-pencils-100-bulk.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/newspaper-pencils-100-bulk.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/newspaper-pencils-100-bulk.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/paddy-toran.md | description 100 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/paddy-toran.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Sustainable Décor Handcrafted by Rural Artisans 🌳 Elevate your entrance with a product that honors nature and " | "- Zero-Waste: A completely biodegradable alternative to plastic-heavy decorations." | 2A-2C
+Medium | products/paddy-toran.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/paddy-toran.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/paddy-toran.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/paddy-toran.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/paddy-toran.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/paddy-toran.md:seoTitle | title length 23 (target 30–60) | 2E
+Medium | products/pawfect-pet-desk-calendar-2026.md | description 130 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/pawfect-pet-desk-calendar-2026.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/pawfect-pet-desk-calendar-2026.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/pawfect-pet-desk-calendar-2026.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/pawfect-pet-desk-calendar-2026.md:seoDescription | description length 167 (target 120–160) | 2E
+Medium | products/pawfect-pet-desk-calendar-2026.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/plant-me-diary-a5.md | description 61 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/plant-me-diary-a5.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with this Plant Me from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/plant-me-diary-a5.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/plant-me-diary-a5.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/plant-me-diary-a5.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/plant-me-diary-a5.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/plantable-coasters-30-units.md | description 72 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/plantable-coasters-30-units.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "- Zero Waste: Fully biodegradable—from your table to your garden." | "- The Perfect Green Gift: Spread the message of sustainability with a gift that literally grows." | 2A-2C
+Medium | products/plantable-coasters-30-units.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/plantable-coasters-30-units.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/plantable-coasters-30-units.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/plantable-coasters-30-units.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/plantable-coasters-30-units.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/plantable-kites-set-of-10.md | description 71 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/plantable-kites-set-of-10.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "🪁 Celebrate the festival of kites with our eco-friendly twist!" | "🌿 Biodegradable Haldi & Kumkum shells" | 2A-2C
+Medium | products/plantable-kites-set-of-10.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/plantable-kites-set-of-10.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/plantable-kites-set-of-10.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/plantable-kites-set-of-10.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/plantable-kites-set-of-10.md:seoDescription | description length 165 (target 120–160) | 2E
+Medium | products/plantable-kites-set-of-10.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/plantable-tricolour-flags-pack-of-30.md | description 19 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/plantable-tricolour-flags-pack-of-30.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/plantable-tricolour-flags-pack-of-30.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/plantable-tricolour-flags-pack-of-30.md:images | 3 image(s) under 800px shortest side (Shopping bar): plantable-tricolour-flags-pack-of-30-3.jpg 1103x632; plantable-tricolour-flags-pack-of-30-4.jpg 433x288; plantable-tricolour-flags-pack-of-30-5.jpg 1407x718 | 2F
+Medium | products/plantable-tricolour-flags-pack-of-30.md:images.alt | 5/5 images without alt text (object + material + context) | 2A-2C
+Medium | products/plantable-tricolour-flags-pack-of-30.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/plantable-tricolour-flags-pack-of-30.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/recycled-paper-notebook-set-of-2.md | description 64 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/recycled-paper-notebook-set-of-2.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/recycled-paper-notebook-set-of-2.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/recycled-paper-notebook-set-of-2.md:images | 3 image(s) under 800px shortest side (Shopping bar): recycled-paper-notebook-set-of-2-1.jpg 720x1280; recycled-paper-notebook-set-of-2-2.jpg 1280x720; recycled-paper-notebook-set-of-2-3.jpg 720x720 | 2F
+Medium | products/recycled-paper-notebook-set-of-2.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/recycled-paper-notebook-set-of-2.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/reusable-tea-infuser.md | description 88 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/reusable-tea-infuser.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice for your morning routine." | "- Eco-Mission: Part of the Araatrika movement to bring affordable, sustainable alternatives to every home." | 2A-2C
+Medium | products/reusable-tea-infuser.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/reusable-tea-infuser.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/reusable-tea-infuser.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/reusable-tea-infuser.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/scrub-pads-set-of-4.md | description 88 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/scrub-pads-set-of-4.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Tough on Stains, Kind to the Earth Make a conscious choice for your daily chores." | 2A-2C
+Medium | products/scrub-pads-set-of-4.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/scrub-pads-set-of-4.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/scrub-pads-set-of-4.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/scrub-pads-set-of-4.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-balls-set-of-10.md | description 62 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-balls-set-of-10.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-balls-set-of-10.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-balls-set-of-10.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-balls-set-of-10.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-colour-pencils-set-of-2-boxes.md | description 39 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-colour-pencils-set-of-2-boxes.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-colour-pencils-set-of-2-boxes.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-colour-pencils-set-of-2-boxes.md:images.alt | 8/8 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-colour-pencils-set-of-2-boxes.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-paper-a4-set-of-4.md | description 121 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-paper-a4-set-of-4.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-paper-a4-set-of-4.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-paper-a4-set-of-4.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-paper-a4-set-of-4.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-paper-a4-set-of-4.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-pencils-set-of-4-boxes.md | description 37 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-pencils-set-of-4-boxes.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with Pencils from Eco Happy." | 2A-2C
+Medium | products/seed-pencils-set-of-4-boxes.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-pencils-set-of-4-boxes.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-pencils-set-of-4-boxes.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-pencils-set-of-4-boxes.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-pens-100-bulk.md | description 106 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-pens-100-bulk.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Switch to sustainable stationery today and reduce your carbon footprint" | 2A-2C
+Medium | products/seed-pens-100-bulk.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-pens-100-bulk.md:availability | bulk item marked InStock (schema/feed should say MadeToOrder/PreOrder) | 2E
+Medium | products/seed-pens-100-bulk.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-pens-100-bulk.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-pens-100-bulk.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-pens-set-of-10.md | description 132 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-pens-set-of-10.md | 3 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Perfect for students, offices, or eco-friendly gifting!" | "Switch to the ultimate green alternative and watch your words grow into a garden." | 2A-2C
+Medium | products/seed-pens-set-of-10.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-pens-set-of-10.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-pens-set-of-10.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-pens-set-of-10.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-evil-eye-band.md | description 39 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-evil-eye-band.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-evil-eye-band.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-evil-eye-band.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-evil-eye-band-3.jpg 800x600; seed-rakhi-evil-eye-band-4.jpg 1000x636 | 2F
+Medium | products/seed-rakhi-evil-eye-band.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-evil-eye-band.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-evil-eye-band.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-rakhi-festive-kit.md | description 0 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-festive-kit.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-festive-kit.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-festive-kit.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/seed-rakhi-festive-kit.md:images.alt | 1/1 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-festive-kit.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-festive-kit.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-rakhi-lady-finger.md | description 33 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-lady-finger.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-lady-finger.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-lady-finger.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-lady-finger-1.jpg 750x1000; seed-rakhi-lady-finger-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-lady-finger.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-lady-finger.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-lady-finger.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-rakhi-pumpkin.md | description 29 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-pumpkin.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-pumpkin.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-pumpkin.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-pumpkin-1.png 707x1000; seed-rakhi-pumpkin-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-pumpkin.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-pumpkin.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-pumpkin.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-rakhi-spinach-and-bittergourd.md | description 30 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:images | 1 image(s) under 800px shortest side (Shopping bar): seed-rakhi-spinach-and-bittergourd-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/seed-rakhi-sunflower.md | description 29 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-sunflower.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/seed-rakhi-sunflower.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/seed-rakhi-sunflower.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/seed-rakhi-sunflower.md:images.alt | 2/2 images without alt text (object + material + context) | 2A-2C
+Medium | products/seed-rakhi-sunflower.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/seed-rakhi-sunflower.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/sunshine-hamper-2026.md | description 56 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/sunshine-hamper-2026.md | 2 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice with this Sunshine Hamper from Eco Happy." | "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/sunshine-hamper-2026.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/sunshine-hamper-2026.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/sunshine-hamper-2026.md:images.alt | 3/3 images without alt text (object + material + context) | 2A-2C
+Medium | products/sunshine-hamper-2026.md:seoDescription | description length 165 (target 120–160) | 2E
+Medium | products/sunshine-hamper-2026.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/sunshine-planner-2026.md | description 97 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/sunshine-planner-2026.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/sunshine-planner-2026.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/sunshine-planner-2026.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/sunshine-planner-2026.md:seoDescription | description length 164 (target 120–160) | 2E
+Medium | products/sunshine-planner-2026.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/travel-kit.md | description 70 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/travel-kit.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/travel-kit.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/travel-kit.md:images.alt | 5/5 images without alt text (object + material + context) | 2A-2C
+Medium | products/travel-kit.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/travel-kit.md:seoTitle | title length 22 (target 30–60) | 2E
+Medium | products/upcycled-bedsheet.md | description 60 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-bedsheet.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "- The Look: Timeless designs that fit perfectly into a conscious home." | 2A-2C
+Medium | products/upcycled-bedsheet.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/upcycled-bedsheet.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/upcycled-bedsheet.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/upcycled-bedsheet.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/upcycled-bedsheet.md:seoTitle | title length 29 (target 30–60) | 2E
+Medium | products/upcycled-bedsheet.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/upcycled-cloth-bags-set-of-10.md | description 92 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-10.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice for your daily errands." | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-10.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/upcycled-cloth-bags-set-of-10.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/upcycled-cloth-bags-set-of-10.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/upcycled-cloth-bags-set-of-10.md:images.alt | 1/1 images without alt text (object + material + context) | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-10.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/upcycled-cloth-bags-set-of-10.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/upcycled-cloth-bags-set-of-5.md | description 92 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-5.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Make a conscious choice for your daily errands." | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-5.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/upcycled-cloth-bags-set-of-5.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/upcycled-cloth-bags-set-of-5.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/upcycled-cloth-bags-set-of-5.md:images.alt | 1/1 images without alt text (object + material + context) | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-5.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/upcycled-cloth-bags-set-of-5.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/upcycled-diary-a5.md | description 59 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-diary-a5.md | 1 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Switch to sustainable stationery today and reduce your carbon footprint." | 2A-2C
+Medium | products/upcycled-diary-a5.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/upcycled-diary-a5.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/upcycled-diary-a5.md:images.alt | 4/4 images without alt text (object + material + context) | 2A-2C
+Medium | products/upcycled-diary-a5.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/upcycled-patchwork-fabric.md | 4 unsubstantiated green-claim sentence(s) (CCPA/ASCI: name the material/number): "Create your own sustainable fashion statement by sewing trendy and eco-friendly garments such as dresses, tops" | "Craft bed sheets that are not only soft and comfortable but also tell a story of sustainability and ethical ch" | 2A-2C
+Medium | products/upcycled-patchwork-fabric.md:answer | no answer block (40–60 words: what · material · use · who-for) | 1C/2A-2C
+Medium | products/upcycled-patchwork-fabric.md:faq | no FAQs (need 3–5 visible, product-specific; FAQPage schema must match) | 2G
+Medium | products/upcycled-patchwork-fabric.md:images.alt | 5/5 images without alt text (object + material + context) | 2A-2C
+Medium | products/upcycled-patchwork-fabric.md:seoDescription | empty (editorial — 120–160 chars answering the buyer's worry) | 2E
+Medium | products/upcycled-patchwork-fabric.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Low | guides/5-personalized-gifting-ideas-for-this-christmas.md | em dashes in body (brand kit: none) | 3A
+Low | guides/5-personalized-gifting-ideas-for-this-christmas.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md | stat density 0.7/100w (target ≥1/100w) | 3A
+Low | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/how-small-businesses-can-reduce-their-carbon-footprint.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/international-zero-waste-day.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | em dashes in body (brand kit: none) | 3A
+Low | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | em dashes in body (brand kit: none) | 3A
+Low | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md:description | description does not end cleanly (write a real one) | 3A
+Low | guides/zero-waste-birthday-gifts.md:cover | stock cover (design rule: real photography only) | 3A
+Low | pages/about.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/about.md | Wix-era voice: "beacon of sustainability", "sustainable luxury", "blossomed into", "purpose-driven" | 3A-3E
+Low | pages/faq.md | Wix-era voice: "eco-conscious" | 3A-3E
+Low | pages/gifting-bulk-and-custom.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/gifting-corporate.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/gifting-return-gifts.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/home.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/shop-home-and-travel.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/terms.md | Wix-era voice: "eco-conscious" | 3A-3E
+Low | partners.json | unverified partner name(s): KNAG (verify name) | Sprint 0
+Low | products/advanced-mandala-book-with-colour-pencils.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/advanced-mandala-book-with-colour-pencils.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/bamboo-toothbrush-set-of-2.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/beginners-mandala-book-with-colour-pencils.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/beginners-mandala-book-with-colour-pencils.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/checkerboard-planner-2026.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/checkerboard-planner-2026.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/colour-pencils-set-of-2-boxes.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/colour-pencils-set-of-2-boxes.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/colour-pencils-set-of-2-boxes.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/customised-seed-pencils-100-bulk.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/customised-seed-pencils-100-bulk.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/customised-seed-pencils-100-bulk.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/customised-seed-pencils-50.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/customised-seed-pencils-50.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/customised-seed-pencils-50.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/cutlery-kit.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/desk-calendar-2024.md:retired | retired: exclude from the build (retired: true filter) and add /products/desk-calendar-2024/ → successor as a safety net | 3F
+Low | products/desk-calendar-2026.md | Wix-era voice: "eco-conscious" | 2A-2C
+Low | products/desk-calendar-2026.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/diy-animal-keychain-kit.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/foldable-cloth-bag.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/foldable-cloth-bag.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/furbaby-premium-gift-box.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/grow-me-kit.md | Wix-era voice: "conscious lifestyle" | 2A-2C
+Low | products/grow-me-kit.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/mandala-books-set-with-colour-pencils.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/mandala-books-set-with-colour-pencils.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/multicolour-laptop-sleeve.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/newspaper-pencil-box-set-of-2.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/newspaper-pencil-box-set-of-2.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/newspaper-pencils-100-bulk.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/newspaper-pencils-100-bulk.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/paddy-toran.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/paddy-toran.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/pawfect-pet-desk-calendar-2026.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/plant-me-diary-a5.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/plant-me-diary-a5.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/plant-me-diary-a5.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/plantable-coasters-30-units.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/plantable-coasters-30-units.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/plantable-kites-set-of-10.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/plantable-tricolour-flags-pack-of-30.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/recycled-paper-notebook-set-of-2.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/recycled-paper-notebook-set-of-2.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/reusable-tea-infuser.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/reusable-tea-infuser.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/reusable-tea-infuser.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/scrub-pads-set-of-4.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/scrub-pads-set-of-4.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/scrub-pads-set-of-4.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-balls-set-of-10.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/seed-balls-set-of-10.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-colour-pencils-set-of-2-boxes.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/seed-colour-pencils-set-of-2-boxes.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-colour-pencils-set-of-2-boxes.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-paper-a4-set-of-4.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-pencils-set-of-4-boxes.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/seed-pencils-set-of-4-boxes.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-pencils-set-of-4-boxes.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-pens-100-bulk.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/seed-pens-100-bulk.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-pens-100-bulk.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-pens-set-of-10.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/seed-pens-set-of-10.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-pens-set-of-10.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-evil-eye-band.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-festive-kit.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-lady-finger.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-pumpkin.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-spinach-and-bittergourd.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/seed-rakhi-sunflower.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/sunshine-hamper-2026.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/sunshine-hamper-2026.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/sunshine-hamper-2026.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/sunshine-planner-2026.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/sunshine-planner-2026.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/travel-kit.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/upcycled-bedsheet.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-10.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-10.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-10.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-5.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-5.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-5.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/upcycled-diary-a5.md | em dash in body (brand kit: none) | 2A-2C
+Low | products/upcycled-diary-a5.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/upcycled-diary-a5.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Low | products/upcycled-patchwork-fabric.md | Wix-era voice: "eco-conscious" | 2A-2C
+Low | products/upcycled-patchwork-fabric.md:related | 0 related product(s) (target 2–3) | 2A-2C
+Info | assets-web | retired AI-generated asset still in package: home-impact-infographic-gemini-generated.jpg (never ship) | 1D/3B
+Info | guides/7-best-ways-to-stay-motivated-as-a-small-business-owner.md | marked redirect → 301 to /learn/ (keep old URL in _redirects; skip content checks) | 3A
+Info | guides/positive-environmental-news-of-2025.md | marked redirect → 301 to /learn/ (keep old URL in _redirects; skip content checks) | 3A
+Info | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | marked merge: Merge with the labels post into asset #8 (how to check a sustainable claim). | 3A
+Info | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | marked merge: Merge with the greenwashing post into asset #8. | 3A
+Info | partners.json | 19 partner logos — display permission unconfirmed for all (Sprint 0 decision) | Sprint 0
+Info | site.json | email TODO: hello@ecohappy.in (create + forward) | Sprint 0
+
+TOTAL: 496 findings — High 2, Medium 374, Low 113, Info 7
+Scope: 47 products · 12 guides · 14 pages · 79 redirect lines
+
+## Citability scorecard — products
+| Product | Answer | Words | Imgs | Alt | ≥800px | FAQ | SKU | SEO T/D | Green | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| advanced-mandala-book-with-colour-pencils | — | 84 | 2 | 0/2 | ✗ | 0 | — | T/– | 0 | needs work |
+| bamboo-toothbrush-set-of-2 | — | 24 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 0 | needs work |
+| beginners-mandala-book-with-colour-pencils | — | 86 | 2 | 0/2 | ✗ | 0 | — | T/– | 0 | needs work |
+| checkerboard-planner-2026 | — | 91 | 4 | 0/4 | ✓ | 0 | — | T/– | 1 | needs work |
+| colour-pencils-set-of-2-boxes | — | 38 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| customised-seed-pencils-100-bulk | — | 66 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| customised-seed-pencils-50 | — | 77 | 3 | 0/3 | ✗ | 0 | — | T/– | 2 | needs work |
+| cutlery-kit | — | 57 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 0 | needs work |
+| desk-calendar-2024 | — | 54 | 4 | 0/4 | ✓ | 0 | — | T/– | 0 | needs work |
+| desk-calendar-2026 | — | 78 | 5 | 0/5 | ✓ | 0 | — | T/D | 2 | needs work |
+| diy-animal-keychain-kit | — | 32 | 4 | 0/4 | ✓ | 0 | — | T/– | 0 | needs work |
+| foldable-cloth-bag | — | 69 | 3 | 0/3 | ✓ | 0 | — | T/– | 2 | needs work |
+| furbaby-premium-gift-box | — | 115 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| grow-me-kit | — | 101 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| mandala-books-set-with-colour-pencils | — | 66 | 2 | 0/2 | ✗ | 0 | — | T/– | 2 | needs work |
+| multicolour-laptop-sleeve | — | 102 | 2 | 0/2 | ✓ | 0 | — | T/– | 1 | needs work |
+| newspaper-pencil-box-set-of-2 | — | 188 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| newspaper-pencils-100-bulk | — | 58 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| paddy-toran | — | 100 | 2 | 0/2 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| pawfect-pet-desk-calendar-2026 | — | 130 | 3 | 0/3 | ✓ | 0 | — | T/D | 0 | needs work |
+| plant-me-diary-a5 | — | 61 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| plantable-coasters-30-units | — | 72 | 3 | 0/3 | ✓ | 0 | — | T/– | 2 | needs work |
+| plantable-kites-set-of-10 | — | 71 | 2 | 0/2 | ✓ | 0 | — | T/D | 2 | needs work |
+| plantable-tricolour-flags-pack-of-30 | — | 19 | 5 | 0/5 | ✗ | 0 | — | T/– | 0 | needs work |
+| recycled-paper-notebook-set-of-2 | — | 64 | 3 | 0/3 | ✗ | 0 | ✓ | T/– | 0 | needs work |
+| reusable-tea-infuser | — | 88 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 2 | needs work |
+| scrub-pads-set-of-4 | — | 88 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| seed-balls-set-of-10 | — | 62 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 0 | needs work |
+| seed-colour-pencils-set-of-2-boxes | — | 39 | 8 | 0/8 | ✓ | 0 | ✓ | T/– | 0 | needs work |
+| seed-paper-a4-set-of-4 | — | 121 | 3 | 0/3 | ✓ | 0 | — | T/– | 0 | needs work |
+| seed-pencils-set-of-4-boxes | — | 37 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| seed-pens-100-bulk | — | 106 | 3 | 0/3 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| seed-pens-set-of-10 | — | 132 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 3 | needs work |
+| seed-rakhi-evil-eye-band | — | 39 | 4 | 0/4 | ✗ | 0 | — | T/– | 0 | needs work |
+| seed-rakhi-festive-kit | — | 0 | 1 | 0/1 | ✓ | 0 | — | T/– | 0 | needs work |
+| seed-rakhi-lady-finger | — | 33 | 3 | 0/3 | ✗ | 0 | — | T/– | 0 | needs work |
+| seed-rakhi-pumpkin | — | 29 | 3 | 0/3 | ✗ | 0 | — | T/– | 0 | needs work |
+| seed-rakhi-spinach-and-bittergourd | — | 30 | 3 | 0/3 | ✗ | 0 | — | T/– | 0 | needs work |
+| seed-rakhi-sunflower | — | 29 | 2 | 0/2 | ✓ | 0 | — | T/– | 0 | needs work |
+| sunshine-hamper-2026 | — | 56 | 3 | 0/3 | ✓ | 0 | — | T/D | 2 | needs work |
+| sunshine-planner-2026 | — | 97 | 4 | 0/4 | ✓ | 0 | — | T/D | 0 | needs work |
+| travel-kit | — | 70 | 5 | 0/5 | ✓ | 0 | ✓ | T/– | 0 | needs work |
+| upcycled-bedsheet | — | 60 | 4 | 0/4 | ✓ | 0 | — | T/– | 1 | needs work |
+| upcycled-cloth-bags-set-of-10 | — | 92 | 1 | 0/1 | ✓ | 0 | — | T/– | 1 | needs work |
+| upcycled-cloth-bags-set-of-5 | — | 92 | 1 | 0/1 | ✓ | 0 | — | T/– | 1 | needs work |
+| upcycled-diary-a5 | — | 59 | 4 | 0/4 | ✓ | 0 | ✓ | T/– | 1 | needs work |
+| upcycled-patchwork-fabric | — | 322 | 5 | 0/5 | ✓ | 0 | — | T/– | 4 | needs work |
+
+## Citability scorecard — guides
+| Guide | Action | Answer block | Words | Stats | Desc len | Cover | Verdict |
+|---|---|---|---|---|---|---|---|
+| 5-personalized-gifting-ideas-for-this-christmas | keep | ✓ | 478 | 0.4/100w | 500 | ✓ | close |
+| 7-best-ways-to-stay-motivated-as-a-small-busines | redirect | n/a | 649 | n/a | n/a | n/a | redirect |
+| embracing-sustainability-top-eco-friendly-corpor | keep | ✓ | 556 | 0.7/100w | 499 | — | needs work |
+| how-small-businesses-can-reduce-their-carbon-foo | keep | ✓ | 214 | 0.0/100w | 500 | ✓ | needs work |
+| international-zero-waste-day | keep | ✓ | 230 | 0.4/100w | 509 | ✓ | needs work |
+| plantable-kites-soaring-high | keep | ✗ | 39 | 2.6/100w | 137 | ✓ | close |
+| positive-environmental-news-of-2025 | redirect | n/a | 346 | n/a | n/a | n/a | redirect |
+| sustainable-stationery-for-luxury-resorts-across | keep | ✓ | 60 | 0.0/100w | 398 | — | needs work |
+| the-truth-about-sustainable-products-what-s-real | merge | ✓ | 297 | 0.0/100w | 500 | ✓ | needs work |
+| understanding-sustainable-labels-materials-and-m | merge | ✓ | 256 | 0.0/100w | 500 | ✓ | needs work |
+| what-are-sustainable-gifts-why-they-matter-more- | keep | ✓ | 619 | 0.2/100w | 499 | — | needs work |
+| zero-waste-birthday-gifts | keep | ✓ | 47 | 0.0/100w | 133 | stock | close |
+
+## Redirect coverage: products 47/47 · guides 12/12 · pages 13/14
+Reminder: run the deploy-freshness + git-pipeline probes and the manual checks (skill STEP 0/2).
