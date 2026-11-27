@@ -1335,3 +1335,10 @@ If a future astro/vite/rolldown upgrade fixes the underlying export-map bug,
 both can be reverted -- but until then, this would otherwise silently block
 every future weekly run's build step from a clean install, so it's worth a future
 run checking this note before re-diagnosing from scratch.
+
+## 2026-11-26 citability audit additions (seasonal look-ahead + gaps)
+- **SANKRANTI (14 Jan 2027), due 3 Dec 2026:** expand plantable-kites-soaring-high.md (about 205 words, no stat, under the 400-word floor) into a sourced kites guide, and add a third image to plantable-kites-set-of-10. The kites product page says "ships within 7 days" (owner fact: festive dispatch time). Enters the 6-week window now.
+- **REPUBLIC DAY (26 Jan 2027), due 15 Dec 2026:** tricolour flags guide. plantable-tricolour-flags-pack-of-30 has 3 images under 800 px (photography, owner) and says "ships within 7 days" (owner fact). Current guide files the flags under Diwali (5 Oct note); move to a Republic Day angle.
+- **CHRISTMAS (25 Dec), refresh overdue since 13 Nov:** d5186e3 (local, unpushed). Christmas is 29 days out. Owner push required.
+- **LOCAL-ONLY POSTS awaiting push:** Pune Diwali spike (16 Nov) and Black Friday returns guide (23 Nov) are 404 live. The Black Friday guide needs the attribution fix in the report's Proposed edits B before publication.
+- **WEDDING SEASON (target 31 Oct):** likely covered by the 26 Oct Maharashtra flower-ban post. Mark done, or keep open if a separate wedding return-gifts guide is wanted.

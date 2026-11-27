@@ -1,0 +1,147 @@
+Medium | / | image missing/empty alt | 2F
+Medium | /about/ | image missing/empty alt | 2F
+Medium | /events/ | image missing/empty alt | 2F
+Medium | /shop/ecohappydiwalihamper/ | Product schema missing sku | 2E
+Medium | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md | low stat density: 0 number/source signals in 342 words (target ≥1 per 100) | 3A
+Medium | guides/embracing-sustainability-top-eco-friendly-corporate-gifting-trends-for-2025.md | thin: 342 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md | low stat density: 0 number/source signals in 357 words (target ≥1 per 100) | 3A
+Medium | guides/how-small-businesses-can-reduce-their-carbon-footprint.md | thin: 357 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/international-zero-waste-day.md | low stat density: 1 number/source signals in 230 words (target ≥1 per 100) | 3A
+Medium | guides/international-zero-waste-day.md | thin: 230 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/plantable-kites-soaring-high.md | low stat density: 0 number/source signals in 205 words (target ≥1 per 100) | 3A
+Medium | guides/plantable-kites-soaring-high.md | thin: 205 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | low stat density: 0 number/source signals in 120 words (target ≥1 per 100) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | thin: 120 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/sustainable-stationery-for-luxury-resorts-across-the-globe.md | 2 unsubstantiated green-claim sentence(s): "We've supplied sustainable stationery to Six Senses Hotels Resorts Spas for guest amenities across several of " | "Luxury hospitality can't compromise on how something looks or feels in a guest's hands, and it also can't clai" | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | thin: 301 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | 2 unsubstantiated green-claim sentence(s): "A greenwashed one uses a feeling instead: "eco-conscious," "natural," "planet-friendly," none of it backed by " | "A brand that says "eco-friendly" without saying what makes it so is increasingly on the wrong side of that rul" | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | low stat density: 1 number/source signals in 288 words (target ≥1 per 100) | 3A
+Medium | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | thin: 288 words (Sprint 3A target 400–600; merge/expand per migration.action) | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | low stat density: 2 number/source signals in 739 words (target ≥1 per 100) | 3A
+Medium | guides/what-are-sustainable-gifts-why-they-matter-more-than-ever.md | 4 unsubstantiated green-claim sentence(s): "A gift is worth calling sustainable when you can name what it is made of, what happens to it after use, and ho" | "A label like "eco-friendly" on its own doesn't show whether a gift meets that bar." | 3A
+Medium | guides/zero-waste-birthday-gifts.md | 5 unsubstantiated green-claim sentence(s): "What makes a birthday gift zero-waste?" | "Which zero-waste birthday gifts can you buy from Eco Happy?" | 3A
+Medium | pages/faq.md | 1 unsubstantiated green-claim sentence(s): "How is Eco Happy different from a reseller of sustainability-branded products?" | 3A-3E
+Medium | pages/terms.md | 1 unsubstantiated green-claim sentence(s): "Eco Happy is not responsible for delays caused by logistics partners, natural events, or incorrect address det" | 3A-3E
+Medium | products/advanced-mandala-book-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): advanced-mandala-book-with-colour-pencils-2.jpg 756x756 | 2F
+Medium | products/bamboo-toothbrush-set-of-2.md | description 82 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/beginners-mandala-book-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): beginners-mandala-book-with-colour-pencils-2.jpg 756x756 | 2F
+Medium | products/customised-seed-pencils-50.md:images | 1 image(s) under 800px shortest side (Shopping bar): customised-seed-pencils-50-3.jpg 720x720 | 2F
+Medium | products/cutlery-kit.md | description 114 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/diy-animal-keychain-kit.md | description 114 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/ecohappydiwalihamper.md | description 64 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/ecohappydiwalihamper.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/ecohappydiwalihamper.md:sku | SKU missing (owner: assign per convention, e.g. ESP###) | Sprint 0
+Medium | products/foldable-cloth-bag.md | description 131 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/mandala-book.md | description 138 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/mandala-book.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/mandala-book.md:images | 2 image(s) under 800px shortest side (Shopping bar): mandala-book-1.jpg 690x630; mandala-book-2.jpg 560x935 | 2F
+Medium | products/mandala-books-set-with-colour-pencils.md:images | 1 image(s) under 800px shortest side (Shopping bar): mandala-books-set-with-colour-pencils-1.jpg 756x756 | 2F
+Medium | products/multicolour-laptop-sleeve.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/newspaper-pencils-100-bulk.md | description 128 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/paddy-toran.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/plant-me-diary-a5.md | description 143 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/plantable-kites-set-of-10.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/plantable-tricolour-flags-pack-of-30.md:images | 3 image(s) under 800px shortest side (Shopping bar): plantable-tricolour-flags-pack-of-30-3.jpg 1103x632; plantable-tricolour-flags-pack-of-30-4.jpg 433x288; plantable-tricolour-flags-pack-of-30-5.jpg 1407x718 | 2F
+Medium | products/recycled-paper-notebook-set-of-2.md | description 130 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/recycled-paper-notebook-set-of-2.md:images | 3 image(s) under 800px shortest side (Shopping bar): recycled-paper-notebook-set-of-2-1.jpg 720x1280; recycled-paper-notebook-set-of-2-2.jpg 1280x720; recycled-paper-notebook-set-of-2-3.jpg 720x720 | 2F
+Medium | products/reusable-tea-infuser.md | description 143 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/scrub-pads-set-of-4.md | description 128 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-evil-eye-band.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-evil-eye-band-3.jpg 800x600; seed-rakhi-evil-eye-band-4.jpg 1000x636 | 2F
+Medium | products/seed-rakhi-festive-kit.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/seed-rakhi-lady-finger.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-lady-finger-1.jpg 750x1000; seed-rakhi-lady-finger-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-pumpkin.md | description 148 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-pumpkin.md:images | 2 image(s) under 800px shortest side (Shopping bar): seed-rakhi-pumpkin-1.jpg 707x1000; seed-rakhi-pumpkin-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-spinach-and-bittergourd.md:images | 1 image(s) under 800px shortest side (Shopping bar): seed-rakhi-spinach-and-bittergourd-2.jpg 562x1000 | 2F
+Medium | products/seed-rakhi-sunflower.md | description 148 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/seed-rakhi-sunflower.md:images | only 2 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/travel-kit.md | description 128 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-bedsheet.md | description 111 words (target 150–300 in Jagruti's voice) | 2A-2C
+Medium | products/upcycled-cloth-bags-set-of-10.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/upcycled-cloth-bags-set-of-5.md:images | only 1 image(s) — need ≥3 (hero / in-use / detail) | 2F
+Medium | products/upcycled-diary-a5.md | description 124 words (target 150–300 in Jagruti's voice) | 2A-2C
+Low | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | stat density 1.0/100w (target ≥1/100w) | 3A
+Low | pages/about.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/gifting-corporate.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/gifting-return-gifts.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/home.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/learn.md | no H1 recorded (define in the Astro template) | 1B
+Low | pages/shop-home-and-travel.md | no H1 recorded (define in the Astro template) | 1B
+Low | partners.json | unverified partner name(s): KNAG (verify name) | Sprint 0
+Low | products/advanced-mandala-book-with-colour-pencils.md:answer | answer is 27 words (target 40–60) | 2A-2C
+Low | products/advanced-mandala-book-with-colour-pencils.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/advanced-mandala-book-with-colour-pencils.md:retired | retired: exclude from the build (retired: true filter) and add /products/advanced-mandala-book-with-colour-pencils/ → successor as a safety net | 3F
+Low | products/bamboo-toothbrush-set-of-2.md:answer | answer is 21 words (target 40–60) | 2A-2C
+Low | products/bamboo-toothbrush-set-of-2.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/beginners-mandala-book-with-colour-pencils.md:answer | answer is 27 words (target 40–60) | 2A-2C
+Low | products/beginners-mandala-book-with-colour-pencils.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/beginners-mandala-book-with-colour-pencils.md:retired | retired: exclude from the build (retired: true filter) and add /products/beginners-mandala-book-with-colour-pencils/ → successor as a safety net | 3F
+Low | products/checkerboard-planner-2026.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/customised-seed-pencils-100-bulk.md:answer | answer is 39 words (target 40–60) | 2A-2C
+Low | products/customised-seed-pencils-50.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/cutlery-kit.md:answer | answer is 17 words (target 40–60) | 2A-2C
+Low | products/cutlery-kit.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/desk-calendar-2024.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/desk-calendar-2024.md:retired | retired: exclude from the build (retired: true filter) and add /products/desk-calendar-2024/ → successor as a safety net | 3F
+Low | products/desk-calendar-2026.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/diy-animal-keychain-kit.md:answer | answer is 15 words (target 40–60) | 2A-2C
+Low | products/diy-animal-keychain-kit.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/ecohappydiwalihamper.md:answer | answer is 18 words (target 40–60) | 2A-2C
+Low | products/ecohappydiwalihamper.md:specs | no specs (material, size, pack, madeIn, madeBy) | 2A-2C
+Low | products/foldable-cloth-bag.md:answer | answer is 25 words (target 40–60) | 2A-2C
+Low | products/foldable-cloth-bag.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/furbaby-premium-gift-box.md:answer | answer is 15 words (target 40–60) | 2A-2C
+Low | products/furbaby-premium-gift-box.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/mandala-book.md:answer | answer is 33 words (target 40–60) | 2A-2C
+Low | products/mandala-books-set-with-colour-pencils.md:answer | answer is 17 words (target 40–60) | 2A-2C
+Low | products/mandala-books-set-with-colour-pencils.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/mandala-books-set-with-colour-pencils.md:retired | retired: exclude from the build (retired: true filter) and add /products/mandala-books-set-with-colour-pencils/ → successor as a safety net | 3F
+Low | products/multicolour-laptop-sleeve.md:answer | answer is 22 words (target 40–60) | 2A-2C
+Low | products/multicolour-laptop-sleeve.md:faq | only 2 FAQ(s) (target 3–5) | 2G
+Low | products/newspaper-pencil-box-set-of-2.md:answer | answer is 20 words (target 40–60) | 2A-2C
+Low | products/newspaper-pencil-box-set-of-2.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/newspaper-pencils-100-bulk.md:answer | answer is 20 words (target 40–60) | 2A-2C
+Low | products/newspaper-pencils-100-bulk.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/pawfect-pet-desk-calendar-2026.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/plant-me-diary-a5.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/plantable-coasters-30-units.md:answer | answer is 35 words (target 40–60) | 2A-2C
+Low | products/plantable-kites-set-of-10.md:answer | answer is 37 words (target 40–60) | 2A-2C
+Low | products/plantable-tricolour-flags-pack-of-30.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/recycled-paper-notebook-set-of-2.md:answer | answer is 22 words (target 40–60) | 2A-2C
+Low | products/recycled-paper-notebook-set-of-2.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/reusable-tea-infuser.md:answer | answer is 20 words (target 40–60) | 2A-2C
+Low | products/reusable-tea-infuser.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/scrub-pads-set-of-4.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/scrub-pads-set-of-4.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/seed-balls-set-of-10.md:answer | answer is 37 words (target 40–60) | 2A-2C
+Low | products/seed-paper-a4-set-of-4.md:answer | answer is 38 words (target 40–60) | 2A-2C
+Low | products/seed-pens-100-bulk.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-pens-100-bulk.md:answer | answer is 38 words (target 40–60) | 2A-2C
+Low | products/seed-pens-set-of-10.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/seed-pens-set-of-10.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-evil-eye-band.md:answer | answer is 35 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-festive-kit.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-lady-finger.md:answer | answer is 35 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-pumpkin.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-spinach-and-bittergourd.md:answer | answer is 35 words (target 40–60) | 2A-2C
+Low | products/seed-rakhi-sunflower.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/sunshine-hamper-2026.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/sunshine-planner-2026.md:answer | answer is 34 words (target 40–60) | 2A-2C
+Low | products/upcycled-bedsheet.md:answer | answer is 23 words (target 40–60) | 2A-2C
+Low | products/upcycled-bedsheet.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/upcycled-cloth-bags-set-of-10.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-10.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/upcycled-cloth-bags-set-of-5.md:answer | answer is 36 words (target 40–60) | 2A-2C
+Low | products/upcycled-cloth-bags-set-of-5.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Low | products/upcycled-diary-a5.md | Wix-era voice: "make a conscious choice" | 2A-2C
+Low | products/upcycled-patchwork-fabric.md:answer | answer is 14 words (target 40–60) | 2A-2C
+Low | products/upcycled-patchwork-fabric.md:faq | only 1 FAQ(s) (target 3–5) | 2G
+Info | events/ | no events collection yet (workshops — Sprint 3H) | 3H
+Info | guides/7-best-ways-to-stay-motivated-as-a-small-business-owner.md | marked redirect → 301 to /blogs/ (keep old URL in _redirects; skip content checks) | 3A
+Info | guides/positive-environmental-news-of-2025.md | marked redirect → 301 to /blogs/ (keep old URL in _redirects; skip content checks) | 3A
+Info | guides/the-truth-about-sustainable-products-what-s-real-vs-greenwashing.md | marked merge: Merge with the labels post into asset #8 (how to check a sustainable claim). | 3A
+Info | guides/understanding-sustainable-labels-materials-and-marketing-claims-as-a-consumer.md | marked merge: Merge with the greenwashing post into asset #8. | 3A
+Info | partners.json | 19 partner logos — display permission unconfirmed for all (Sprint 0 decision) | Sprint 0
+
+TOTAL: 143 findings — Medium 61, Low 76, Info 6
+Scope: 47 products · 22 guides · 14 pages · 108 redirect lines · 93 built HTML pages
+Reminder: run the deploy-freshness + git-pipeline probes and the manual checks (skill STEP 0/2).
